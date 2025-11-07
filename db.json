@@ -1,0 +1,29 @@
+{
+  "sessions": [],
+  "history": [
+    {
+      "id": "3f2e",
+      "question": "9 × 8",
+      "userAnswer": 75,
+      "correctAnswer": 72,
+      "isCorrect": false,
+      "timestamp": 1762478262661
+    },
+    {
+      "id": "83db",
+      "question": "2 × 4",
+      "userAnswer": 10,
+      "correctAnswer": 8,
+      "isCorrect": false,
+      "timestamp": 1762478265566
+    },
+    {
+      "id": "628b",
+      "question": "6 × 2",
+      "userAnswer": 4,
+      "correctAnswer": 12,
+      "isCorrect": false,
+      "timestamp": 1762478267478
+    }
+  ]
+}
